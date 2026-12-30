@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a session: Six to Six</title>
+<meta name="description" content="Choose a session, a date and a time. Demo booking only.">
+<meta name="theme-color" content="#ffd3c4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 62 38" aria-hidden="true"><path d="M13 30a18 18 0 0 1 36 0Z" fill="#ffb52e"/><path d="M2 32Q31 22 60 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M31 3v5M12 10l3.500 3.700M50 10l-3.500 3.700" stroke="#ffb52e" stroke-width="3.600" stroke-linecap="round"/></svg>Six to Six</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a class="btn" href="book.html" aria-current="page">Book</a></nav>
+</div></header>
+<main id="main">
+
+<div id="book"><div class="wrap lead"><h1>Book a session</h1><p>Choose what, then when. This is a demo, so nothing will really be booked.</p></div>
+<div class="wrap book"><div>
+  <section class="step" style="padding-top:0" id="s1"><h2 id="h1">Which session?</h2><div class="pick" id="pick" role="radiogroup" aria-labelledby="h1"></div></section>
+  <section class="step" style="padding-top:0" id="s2"><h2>Which day?</h2><p id="cal-hint" style="margin-bottom:1rem"></p><div class="cal" id="cal"></div></section>
+  <section class="step" style="padding:0" id="s3"><h2>What time?</h2><div class="times" id="times"></div></section>
+</div>
+<aside class="ticket" aria-label="Your booking"><div id="light" class="crop" data-scene="9" data-view="520 300 760 520"></div><div class="in"><h2 id="t-n">Your session</h2><dl aria-live="polite"><dt>Day</dt><dd id="t-d"></dd><dt>Time</dt><dd id="t-t"></dd><dt>Price</dt><dd id="t-p"></dd></dl><button class="btn" id="go" type="button" disabled>Finish demo booking</button><small>The light above shows the courtyard at the time you choose.</small></div></aside>
+</div></div>
+</main>
+<div class="news maribg sill"><div class="wrap"><div><h2>One letter at sunrise, first Sunday of the month</h2><p>What we are reading, what is growing and which sessions have moved.</p></div>
+<form id="news"><label class="sr" for="n-email">Email address</label><input id="n-email" type="email" autocomplete="email" placeholder="you@example.com" required data-msg="Enter your email address first"><button class="btn palm">Join the letter</button><p class="err" role="alert"></p></form></div></div>
+<footer class="foot dark"><div class="wrap">
+  <div class="cols"><div><a class="logo" href="index.html"><svg viewBox="0 0 62 38" aria-hidden="true"><path d="M13 30a18 18 0 0 1 36 0Z" fill="#ffb52e"/><path d="M2 32Q31 22 60 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M31 3v5M12 10l3.500 3.700M50 10l-3.500 3.700" stroke="#ffb52e" stroke-width="3.600" stroke-linecap="round"/></svg>Six to Six</a><p>A wellness and coaching studio on the Akuapem ridge. We open with the sun and close with it.</p></div>
+  <ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+  <ul><li><a href="book.html">Book a session</a></li><li><a href="../index.html">Designer’s portfolio</a></li></ul></div>
+  <p class="fine">Demo site designed by Emmanuel Oppong Acheampong. Fictional business.</p>
+</div></footer>
+<script src="scene.js"></script>
+<script src="studio.js"></script>
+<script src="book.js"></script>
+</body>
+</html>

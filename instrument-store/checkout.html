@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout: Adwini Instruments</title>
+<meta name="description" content="Demo checkout. No order is placed and no payment is taken.">
+<meta name="theme-color" content="#cbd1ce">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+<link rel="stylesheet" href="store.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html">Adwini<span>Instruments</span></a>
+  <nav aria-label="Main"><a href="catalogue.html">Catalogue</a><a href="quote.html"><span class="lg">Request a </span>quote</a><a href="index.html#carbide">Why gilt handles</a></nav>
+  <form class="search" action="catalogue.html" role="search"><label class="sr" for="tq">Search the catalogue</label><input id="tq" name="q" type="search" placeholder="Search" autocomplete="off"><button aria-label="Search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12.8 12.8L17.5 17.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
+  <button class="cart-btn" type="button"><svg viewBox="0 0 26 22" aria-hidden="true"><rect x="3.5" y="3" width="19" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 7.5H1.2v7h2.3M22.5 7.5h2.3v7h-2.3M8 7v8M13 7v8M18 7v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lbl">Tray</span><span class="num" data-count>0</span></button>
+</div></header>
+<main id="main">
+
+<div class="wrap" id="checkout">
+  <div class="page-head"><h1>Checkout</h1><p>This is a demo. You won’t be asked for payment, and nothing you type leaves this page.</p>
+  <ol class="steps"><li aria-current="step">1. Contact</li><li>2. Shipping</li></ol></div>
+  <div class="form-page">
+    <form id="co" novalidate>
+      <div id="s1"><div class="grid2">
+        <div class="field full"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required data-msg="Enter the name of the person receiving the parcel"><p class="err" role="alert"></p></div>
+        <div class="field "><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required data-rule="email" data-msg="Enter an email address"><p class="err" role="alert"></p></div>
+        <div class="field "><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required data-rule="phone" data-msg="Enter a phone number for the driver"><p class="err" role="alert"></p></div>
+        <div class="field full"><label for="facility">Clinic or facility <span class="hint">optional</span></label><input id="facility" name="facility" autocomplete="organization"><p class="err" role="alert"></p></div>
+      </div><div class="actions"><button class="btn" type="submit">Continue to shipping</button><a href="catalogue.html">Back to the catalogue</a></div></div>
+      <div id="s2" hidden><div class="grid2">
+        <div class="field full"><label for="address">Street address</label><input id="address" name="address" autocomplete="street-address" required data-msg="Enter a street, building or landmark"><p class="err" role="alert"></p></div>
+        <div class="field "><label for="town">Town or city</label><input id="town" name="town" autocomplete="address-level2" required data-msg="Enter a town or city"><p class="err" role="alert"></p></div>
+        <div class="field"><label for="region">Region</label><select id="region" name="region" required data-msg="Choose a region"><option value="">Choose a region</option><option>Ahafo</option><option>Ashanti</option><option>Bono</option><option>Bono East</option><option>Central</option><option>Eastern</option><option>Greater Accra</option><option>North East</option><option>Northern</option><option>Oti</option><option>Savannah</option><option>Upper East</option><option>Upper West</option><option>Volta</option><option>Western</option><option>Western North</option></select><p class="err" role="alert"></p></div>
+        <div class="field full"><label for="gps">Digital address <span class="hint">optional</span></label><input id="gps" name="gps" data-rule="gps" placeholder="GA-123-4567" autocomplete="off"><p class="err" role="alert"></p></div>
+        <fieldset class="full"><legend>Delivery</legend>
+          <label class="radio"><input type="radio" name="delivery" value="35" checked><span>Standard<small>Three to five working days</small></span><span class="num">GH₵ 35.00</span></label>
+          <label class="radio"><input type="radio" name="delivery" value="80"><span>Express<small>Next working day in Accra and Kumasi</small></span><span class="num">GH₵ 80.00</span></label>
+        </fieldset>
+      </div><div class="actions"><button class="btn" type="submit">Finish demo checkout</button><button class="text-btn" type="button" id="back">Back to contact</button></div></div>
+    </form>
+    <aside class="side" id="summary" aria-label="Order summary"></aside>
+  </div>
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="index.html">Adwini<span>Instruments</span></a><p>Surgical and diagnostic hand instruments, drawn to scale. <em>Adwini</em> is Twi for design and craft.</p></div>
+    <ul><li><a href="catalogue.html?category=cutting">Cutting</a></li><li><a href="catalogue.html?category=grasping">Grasping and clamping</a></li><li><a href="catalogue.html?category=diagnostic">Diagnostic</a></li><li><a href="catalogue.html?category=trays">Trays and dishes</a></li></ul>
+    <ul><li><a href="catalogue.html">Full catalogue</a></li><li><a href="quote.html">Request a quote</a></li><li><a href="../index.html">Designer’s portfolio</a></li></ul>
+  </div>
+  <p class="fine">Demo site designed by Emmanuel Oppong Acheampong. Fictional business.</p>
+</div></footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>
