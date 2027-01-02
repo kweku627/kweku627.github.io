@@ -1,4 +1,5 @@
 const films={
+ 'one-minute':{title:'One Minute',detail:'60 seconds | 3D motion graphics explainer | independent concept'},
  countdown:{title:'The Countdown',detail:'60 seconds · AIDO product explainer · independent concept',drive:'https://drive.google.com/file/d/1FGAQm9nKP0wUc12a-WlahQa7qaXZUByV/view'},
  'travel-simplified':{title:'Travel, Simplified.',detail:'16.5 seconds · Product motion · independent concept',drive:'https://drive.google.com/file/d/1jspnGtPlx9v_85_EQjydJP1gBrMM3tQi/view'},
  'clock-out':{title:'Clock Out. Take Off.',detail:'15 seconds · Short-form advertising · independent concept',drive:'https://drive.google.com/file/d/1_zo2uXsUQC_TzBbDlpJsELQFkb-GTHA2/view'},
