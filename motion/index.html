@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Emmanuel Oppong's motion graphics and video editing portfolio. View The Countdown, a 60-second product explainer, and selected advertising concepts.">
+<meta name="theme-color" content="#111515">
+<title>Emmanuel Oppong | Motion & Video</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header class="nav wrap">
+<a href="#top" class="wordmark" aria-label="Emmanuel Oppong, home"><span class="mark">eo<span>.</span></span><span>EMMANUEL OPPONG<small>Motion & Video</small></span></a>
+<nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch</a></nav>
+</header>
+<main id="top">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-copy">
+<p class="label">MOTION GRAPHICS • VIDEO EDITING</p>
+<h1 id="hero-title">Ideas<br>in <span>motion.</span></h1>
+<p class="lead">Product explainers, kinetic typography and advertising concepts that make complex ideas clear, memorable and easy to watch.</p>
+<div class="hero-actions"><button class="primary play" data-film="countdown"> <span class="play-icon" aria-hidden="true">▶</span> Watch featured film</button><a class="secondary" href="#work">Explore portfolio</a></div>
+<div class="hero-meta"><span>Based in Ghana</span><span>Available for remote projects</span></div>
+</div>
+<div class="feature">
+<div class="feature-label"><span>FEATURED WORK</span><span>01:00 / 9:16</span></div>
+<button class="cover featured play" data-film="countdown" aria-label="Play The Countdown, 60 seconds"><img src="media/countdown.jpg" alt="A teal animated screen with the words 4 jobs. One chat and product interface cards"><span class="cover-play">▶</span></button>
+<div class="feature-info"><div><h2>The Countdown</h2><p>60-second product explainer · AIDO concept</p></div><span class="pill">2027</span></div>
+</div>
+</section>
+<section class="work wrap" id="work" aria-labelledby="work-heading">
+<div class="section-head"><div><p class="label">SELECTED PROJECTS</p><h2 id="work-heading">A range of motion.</h2></div><p>Explore different approaches to visual storytelling, from cinematic travel to UI animation and short-form editing.</p></div>
+<div class="grid">
+<article class="project"><button class="cover small play" data-film="travel-simplified" aria-label="Play Travel, Simplified"><img src="media/travel-simplified.jpg" loading="lazy" alt="Travel simplified motion graphic with luminous travel path"><span class="cover-play">▶</span><span class="duration">00:16</span></button><p class="tag">PRODUCT MOTION · SPEC CONCEPT</p><h3>Travel, Simplified.</h3><p>Animated UI and clean type for a conversational travel assistant concept.</p></article>
+<article class="project"><button class="cover small play" data-film="clock-out" aria-label="Play Clock Out. Take Off."><img src="media/clock-out.jpg" loading="lazy" alt="Ocean viewed from a terrace with the words Your Weekend. Your Way."><span class="cover-play">▶</span><span class="duration">00:15</span></button><p class="tag">SOCIAL AD · SPEC CONCEPT</p><h3>Clock Out. Take Off.</h3><p>A fast-paced short-form travel spot focused on spontaneous weekend escapes.</p></article>
+<article class="project"><button class="cover small play" data-film="one-sentence" aria-label="Play One Sentence"><img src="media/one-sentence.jpg" loading="lazy" alt="Traveler walking through an airport with luggage"><span class="cover-play">▶</span><span class="duration">00:17</span></button><p class="tag">CINEMATIC AD · SPEC CONCEPT</p><h3>One Sentence</h3><p>A narrative travel teaser balancing real footage, voiceover and a brand reveal.</p></article>
+</div>
+<article class="interview"><button class="cover wide play" data-film="interview" aria-label="Play Open Knowledge interview practice edit"><img src="media/interview.jpg" loading="lazy" alt="Gautam John speaking in an interview with an animated lower third and captions"><span class="cover-play">▶</span><span class="duration">00:07</span></button><div class="interview-copy"><p class="tag">INTERVIEW EDIT · PRACTICE</p><h3>Open Knowledge</h3><p>A short talking-head edit demonstrating tighter pacing, punch-in framing, speaker identification, readable captions and audio cleanup.</p><button class="text-button play" data-film="interview">Watch the sample</button><p class="credit">Adapted from <a href="https://commons.wikimedia.org/wiki/File:WikipediansSpeak-Gautam_John.webm" target="_blank" rel="noopener">WikipediansSpeak — Gautam John</a> by Subhashish Panigrahi. Trimmed, reframed, captioned and color/audio adjusted. Adaptation: <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p></div></article>
+</section>
+<section id="about" class="about wrap">
+<div><p class="label">CREATIVE APPROACH</p><h2>Clarity first.<br>Motion with purpose.</h2></div>
+<div><p class="lead about-lead">I'm Emmanuel Oppong, a Ghana-based creative and software developer interested in motion, product storytelling and practical video production.</p><p>My workflow combines creative direction, visual development, AI-assisted production and deliberate editing. I build each piece around a clear message, then refine timing, readability and pacing for its intended audience.</p><div class="chips"><span>Kinetic typography</span><span>UI animation</span><span>Product explainers</span><span>Short-form advertising</span><span>Video editing</span></div><p class="note">The films featured here are independent concept and practice samples, not commissioned client work. AI-assisted production is part of the workflow.</p></div>
+</section>
+<section class="contact wrap" id="contact"><div><p class="label">LET'S COLLABORATE</p><h2>Have an idea to bring to life?</h2><p>Available for project-based motion graphics, explainers and advertising video assignments.</p></div><a class="primary" href="mailto:realkweku627@gmail.com">Email Emmanuel</a></section>
+</main>
+<footer class="wrap footer"><span>© 2027 Emmanuel Oppong</span><span>Independent creative portfolio</span><a href="#top">Back to top</a></footer>
+<dialog id="film-dialog" aria-labelledby="film-title"><div class="dialog-header"><div><p class="label">NOW PLAYING</p><h2 id="film-title"></h2></div><button id="close" class="close" aria-label="Close video">×</button></div><video id="player" controls playsinline preload="metadata"></video><div class="dialog-footer"><span id="film-detail"></span><a id="open-original" target="_blank" rel="noopener">Open in Google Drive</a></div></dialog>
+<script src="script.js"></script>
+</body></html>
